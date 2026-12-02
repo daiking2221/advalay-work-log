@@ -1920,5 +1920,13 @@
     ],
     "score": 10,
     "cumulative": 964
+  },
+  {
+    "date": "2026-12-02",
+    "tasks": [
+      "スクリプト実行: in"
+    ],
+    "score": 1,
+    "cumulative": 965
   }
 ]
