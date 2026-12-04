@@ -1945,9 +1945,15 @@
     "tasks": [
       "スクリプト実行: 2026-12",
       "GitHubへファイルをプッシュ",
-      "ファイルを新規作成: reference_xgrids-l3-rental-cost.md"
+      "ファイルを新規作成: reference_xgrids-l3-rental-cost.md",
+      "ファイルを新規作成: reference_xgrids-l3-rental-cost.md、build.py",
+      "スクリプト実行: Presentation",
+      "スクリプト実行: u",
+      "スクリプト実行: print(p.slide_wi",
+      "スクリプト実行: ims=[Image.open(f'b-{i:02d}.p",
+      "スクリプト実行: etre"
     ],
-    "score": 5,
-    "cumulative": 981
+    "score": 9,
+    "cumulative": 985
   }
 ]
