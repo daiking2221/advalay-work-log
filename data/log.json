@@ -1971,5 +1971,16 @@
     ],
     "score": 10,
     "cumulative": 996
+  },
+  {
+    "date": "2026-12-06",
+    "tasks": [
+      "スクリプト実行: Presentatio",
+      "スクリプト実行: f='株式会社Advalay_ピッチ資料_5分版_プレピッチ用",
+      "スクリプト実行: 私たちの提案は",
+      "スクリプト実行: rows=re.findall(r'\\n\\|"
+    ],
+    "score": 1,
+    "cumulative": 997
   }
 ]
