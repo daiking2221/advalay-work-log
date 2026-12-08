@@ -2009,7 +2009,7 @@
       "スクリプト実行: json,requests",
       "スクリプト実行: s=open(p).re"
     ],
-    "score": 2,
-    "cumulative": 1013
+    "score": 4,
+    "cumulative": 1015
   }
 ]
