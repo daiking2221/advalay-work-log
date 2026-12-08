@@ -2007,7 +2007,8 @@
     "tasks": [
       "スクリプト実行: print(type(d),l",
       "スクリプト実行: json,requests",
-      "スクリプト実行: s=open(p).re"
+      "スクリプト実行: s=open(p).re",
+      "GitHubへファイルをプッシュ"
     ],
     "score": 4,
     "cumulative": 1015
