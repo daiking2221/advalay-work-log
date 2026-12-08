@@ -2008,9 +2008,13 @@
       "スクリプト実行: print(type(d),l",
       "スクリプト実行: json,requests",
       "スクリプト実行: s=open(p).re",
-      "GitHubへファイルをプッシュ"
+      "GitHubへファイルをプッシュ",
+      "スクリプト実行: 撮影住戸（４AP住所修正）.xlsx',data_only=Tr",
+      "スクリプト実行: pi",
+      "スクリプト実行: 撮影住戸（４AP住所修正）.xlsx',dat",
+      "スクリプト実行: op"
     ],
-    "score": 4,
-    "cumulative": 1015
+    "score": 6,
+    "cumulative": 1017
   }
 ]
