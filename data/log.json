@@ -2052,7 +2052,8 @@
   {
     "date": "2026-12-12",
     "tasks": [
-      "Claude Codeで各種業務を実施"
+      "Claude Codeで各種業務を実施",
+      "スクリプト実行: wb:"
     ],
     "score": 1,
     "cumulative": 1042
