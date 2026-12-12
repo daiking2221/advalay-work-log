@@ -2054,7 +2054,8 @@
     "tasks": [
       "Claude Codeで各種業務を実施",
       "スクリプト実行: wb:",
-      "スクリプト実行: s=open(f).read()"
+      "スクリプト実行: s=open(f).read()",
+      "GitHubへファイルをプッシュ"
     ],
     "score": 2,
     "cumulative": 1043
