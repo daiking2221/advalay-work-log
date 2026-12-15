@@ -2081,7 +2081,8 @@
       "スクリプト実行: d=json.loa",
       "スクリプト実行: d.get('quotes',d",
       "スクリプト実行: ",
-      "スクリプト実行: last_created_quote.json'"
+      "スクリプト実行: last_created_quote.json'",
+      "スクリプト実行: d=json.load(open('quotes_raw.jso"
     ],
     "score": 10,
     "cumulative": 1061
