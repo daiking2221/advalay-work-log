@@ -2078,9 +2078,12 @@
       "スクリプト実行: im",
       "スクリプト実行: 58,200円（税抜52,909、MF上は",
       "GitHubへファイルをプッシュ",
-      "スクリプト実行: d=json.loa"
+      "スクリプト実行: d=json.loa",
+      "スクリプト実行: d.get('quotes',d",
+      "スクリプト実行: ",
+      "スクリプト実行: last_created_quote.json'"
     ],
-    "score": 7,
-    "cumulative": 1058
+    "score": 9,
+    "cumulative": 1060
   }
 ]
