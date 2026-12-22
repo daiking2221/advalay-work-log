@@ -2142,9 +2142,11 @@
       "GitHubへファイルをプッシュ",
       "スクリプト実行: wb=openpyx",
       "スクリプト実行: s=s.rep",
-      "スクリプト実行: rep"
+      "スクリプト実行: rep",
+      "スクリプト実行: wb=openpyxl.load_workbook('2026-11-28_Ma",
+      "スクリプト実行: User"
     ],
-    "score": 5,
-    "cumulative": 1085
+    "score": 7,
+    "cumulative": 1087
   }
 ]
