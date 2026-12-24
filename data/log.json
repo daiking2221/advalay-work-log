@@ -2156,9 +2156,11 @@
       "スクリプト実行: fi",
       "スクリプト実行: s=open(p,en",
       "スクリプト実行: pr",
-      "GitHubへファイルをプッシュ"
+      "GitHubへファイルをプッシュ",
+      "スクリプト実行: r=[",
+      "スクリプト実行: fetch_quot"
     ],
-    "score": 8,
-    "cumulative": 1098
+    "score": 10,
+    "cumulative": 1100
   }
 ]
