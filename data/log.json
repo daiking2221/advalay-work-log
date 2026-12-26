@@ -2185,7 +2185,8 @@
       "Claude Codeで各種業務を実施",
       "スクリプト実行: \"",
       "スクリプト実行: src=os.path.expanduse",
-      "スクリプト実行: quotes_raw.json'))"
+      "スクリプト実行: quotes_raw.json'))",
+      "スクリプト実行: glob."
     ],
     "score": 8,
     "cumulative": 1118
